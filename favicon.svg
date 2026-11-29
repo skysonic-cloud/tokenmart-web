@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="120" y2="120">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="120" y2="120">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- 背景圆 -->
+  <circle cx="60" cy="60" r="56" fill="#1a1f2e" stroke="url(#g1)" stroke-width="2"/>
+
+  <!-- T 型主图标 (TokenMart / 算市) -->
+  <g filter="url(#glow)">
+    <!-- 算 字符笔画抽象 -->
+    <path d="M40 38 L80 38 L80 46 L40 46 Z" fill="url(#g2)"/>
+    <path d="M58 38 L58 82" stroke="url(#g2)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M40 58 L80 58" stroke="url(#g1)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M40 70 L80 70" stroke="url(#g1)" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- 价格标签符号 ¥ -->
+    <text x="60" y="76" text-anchor="middle" fill="url(#g2)" font-size="18" font-weight="bold" font-family="sans-serif">¥</text>
+  </g>
+
+  <!-- 外圈装饰点 (数据点) -->
+  <circle cx="30" cy="30" r="2.5" fill="#06b6d4" opacity="0.6"/>
+  <circle cx="90" cy="30" r="2.5" fill="#2563eb" opacity="0.6"/>
+  <circle cx="30" cy="90" r="2.5" fill="#7c3aed" opacity="0.6"/>
+  <circle cx="90" cy="90" r="2.5" fill="#06b6d4" opacity="0.6"/>
+
+  <!-- 网格线 (数据/价格隐喻) -->
+  <line x1="20" y1="60" x2="100" y2="60" stroke="#ffffff" stroke-width="0.3" opacity="0.08"/>
+  <line x1="60" y1="20" x2="60" y2="100" stroke="#ffffff" stroke-width="0.3" opacity="0.08"/>
+</svg>
