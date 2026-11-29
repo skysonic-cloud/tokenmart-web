@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tokenmart.app/sitemap.xml
